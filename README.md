@@ -1,5 +1,5 @@
 👋 Hi, I'm Charles Demilade Toriola -
-Creative Developer • React & Flask Specialist
+Design Engineer • React & Flask Specialist
 
 💻 Core Expertise
 
@@ -8,10 +8,6 @@ Building cloud-native applications with React frontends, Node.js/Flask backends 
 🎨 Design Integration
 
 Leveraging Figma, Adobe Creative Suite, and Canva to create modern, aesthetic interfaces.
-
-🌱 Currently Leveling Up
-
-Deep-diving into Docker
 
 💞️ Collaboration Interests
 
@@ -25,7 +21,7 @@ Open to impactful projects involving:
 
 📫 Professional Connect
 → Email: toriola333@gmail.com
-→ Portfolio: charlestoriola.vercel.app
+→ Portfolio: charlestoriola.com
 → Code Conversations: Always open to tech discussions!
 
 <!---
